@@ -11,10 +11,28 @@ images:
 
 # Events Calendar
 
-## <u>November 2026</u>
+## <u>December 2026</u>
 
-🗓️ Saturday, November 14 | 7:30 AM<br/>
+### HEADLANDS Ride
+
+🗓️ Saturday, December 5 | 9:00 AM<br/>
+📍 Pink Puffin Bicycles<br/>
+🔗 <a href="https://luma.com/6098fikm" target="_blank">Luma Link</a>
+
+Powered by Rox, Pink Puffin & NorCal Breakers! Morning ride through the Headlands followed by fresh donuts, giveaways, and a DJ at Pink Puffin.
+
+### The Bird Ride
+
+🗓️ Saturday, December 12 | 7:30 AM<br/>
 📍 Golden Gate Bridge Welcome Center<br/>
-🔗 <a href="https://www.strava.com/clubs/1384021/group_events/3540832227850077162/" target="_blank">Strava Link</a>
+🔗 _coming soon..._
 
 Monthly Pink Puffin x Hummingbird Fuels group ride. Get your punch card! Post-ride hangs and refreshment at Pink Puffin.
+
+### CAFE VANTA DIRT Ride
+
+🗓️ Saturday, December 12 | 8:00 AM<br/>
+📍 Golden Gate Bridge Welcome Center<br/>
+🔗 <a href="https://www.instagram.com/p/DgYQDS_EwDZ/" target="_blank">Insta Link</a>
+
+2hr of chill riding on some headlands dirt before grabbing some coffee and hanging at Pink Puffin Bicycles. This is a no drop ride, come meet some new friends.
