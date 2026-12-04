@@ -25,7 +25,7 @@ Powered by Rox, Pink Puffin & NorCal Breakers! Morning ride through the Headland
 
 🗓️ Saturday, December 12 | 7:30 AM<br/>
 📍 Golden Gate Bridge Welcome Center<br/>
-🔗 _coming soon..._
+🔗 <a href="https://www.strava.com/clubs/1384021/group_events/3563310929616002934/" target="_blank">Strava Link</a>
 
 Monthly Pink Puffin x Hummingbird Fuels group ride. Get your punch card! Post-ride hangs and refreshment at Pink Puffin.
 
